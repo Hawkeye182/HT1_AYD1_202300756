@@ -9,7 +9,7 @@ class APIHandler(BaseHTTPRequestHandler):
             self.end_headers()
             data = {
                 "nombre": "Josue Daniel Lopez Carias",
-                "cancion_favorita": "Like It Like It"
+                "album_favorito": "Lil Fantasy Vol. 1"
             }
             self.wfile.write(json.dumps(data, ensure_ascii=False, indent=2).encode("utf-8"))
         else:
